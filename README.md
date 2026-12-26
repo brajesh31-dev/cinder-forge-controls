@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-34 of 53 planned controls. This number describes the source catalog, not release status.
+38 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -43,6 +43,10 @@
 | 32 | [Chain Breadcrumb](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-chain-breadcrumb) | Navigate actual local tool ancestry; chain links attach and retract with depth. |
 | 33 | [Folding Tool Menu](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-folding-tool-menu) | Native disclosure selects a real local action and closes with Escape. |
 | 34 | [Tool Search](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-tool-search) | Filters an actual local tool record list and displays the exact match count. |
+| 35 | [Ingot Page](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-ingot-page) | Real local record pagination changes the visible ingots. |
+| 36 | [Anvil Return](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-anvil-return) | Return to top of an actual local scroll region; exact scroll offset submitted. |
+| 37 | [Steel Filter](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-steel-filter) | Native category choice filters actual supplied metal inventory. |
+| 38 | [Quench Timer](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-quench-timer) | A real monotonic countdown cools the illustrated blank, supports pause and restart. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
