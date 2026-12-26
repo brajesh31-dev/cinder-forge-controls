@@ -59,7 +59,10 @@
     "./forge-rack-reorder": "./controls/forge-rack-reorder.js",
     "./forge-tool-swap": "./controls/forge-tool-swap.js",
     "./forge-coal-allocation": "./controls/forge-coal-allocation.js",
-    "./forge-capacity": "./controls/forge-capacity.js"
+    "./forge-capacity": "./controls/forge-capacity.js",
+    "./forge-draft-stamp": "./controls/forge-draft-stamp.js",
+    "./forge-review-ingot": "./controls/forge-review-ingot.js",
+    "./forge-final-strike": "./controls/forge-final-strike.js"
   },
   "files": [
     "controls",
