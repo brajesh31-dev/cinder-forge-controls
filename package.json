@@ -39,7 +39,11 @@
     "./forge-focus-gauge": "./controls/forge-focus-gauge.js",
     "./forge-quantity": "./controls/forge-quantity.js",
     "./forge-rivet-spacing": "./controls/forge-rivet-spacing.js",
-    "./forge-stamp-alignment": "./controls/forge-stamp-alignment.js"
+    "./forge-stamp-alignment": "./controls/forge-stamp-alignment.js",
+    "./forge-tabs": "./controls/forge-tabs.js",
+    "./forge-chain-breadcrumb": "./controls/forge-chain-breadcrumb.js",
+    "./forge-folding-tool-menu": "./controls/forge-folding-tool-menu.js",
+    "./forge-tool-search": "./controls/forge-tool-search.js"
   },
   "files": [
     "controls",
