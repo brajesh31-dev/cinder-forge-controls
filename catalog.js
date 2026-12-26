@@ -21,5 +21,9 @@ export const ITEMS=[
 {"slug": "forge-draft-air-dial", "tag": "forge-draft-air-dial", "title": "Draft Air Dial", "description": "Real selected draft percentage turns an original furnace damper."},
 {"slug": "forge-alloy-choice", "tag": "forge-alloy-choice", "title": "Alloy Choice", "description": "Choose an actual alloy ID and display its corresponding illustrative material color."},
 {"slug": "forge-heat-tint", "tag": "forge-heat-tint", "title": "Heat Tint", "description": "A native hex color changes the actual hot-metal tint, not a measured temperature."},
-{"slug": "forge-iron-opacity", "tag": "forge-iron-opacity", "title": "Iron Opacity", "description": "A native percentage controls the actual metal overlay transparency."}
+{"slug": "forge-iron-opacity", "tag": "forge-iron-opacity", "title": "Iron Opacity", "description": "A native percentage controls the actual metal overlay transparency."},
+{"slug": "forge-hammer-height", "tag": "forge-hammer-height", "title": "Hammer Height", "description": "Selected millimeter clearance changes the illustrated real hammer position."},
+{"slug": "forge-metal-thickness", "tag": "forge-metal-thickness", "title": "Metal Thickness", "description": "Actual selected thickness controls the metal cross-section and measuring jaw."},
+{"slug": "forge-tongs-angle", "tag": "forge-tongs-angle", "title": "Tongs Angle", "description": "Native degree input rotates the two forged jaw arms symmetrically."},
+{"slug": "forge-metal-contrast", "tag": "forge-metal-contrast", "title": "Metal Contrast", "description": "Calculates genuine WCAG relative luminance contrast for selected label and plate colors."}
 ];
