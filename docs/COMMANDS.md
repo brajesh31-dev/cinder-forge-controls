@@ -36,3 +36,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Metal Thickness | `npm install @brajesh31-dev/forge-metal-thickness` | `<forge-metal-thickness>` |
 | Tongs Angle | `npm install @brajesh31-dev/forge-tongs-angle` | `<forge-tongs-angle>` |
 | Metal Contrast | `npm install @brajesh31-dev/forge-metal-contrast` | `<forge-metal-contrast>` |
+| Focus Gauge | `npm install @brajesh31-dev/forge-focus-gauge` | `<forge-focus-gauge>` |
+| Forge Quantity | `npm install @brajesh31-dev/forge-quantity` | `<forge-quantity>` |
+| Rivet Spacing | `npm install @brajesh31-dev/forge-rivet-spacing` | `<forge-rivet-spacing>` |
+| Stamp Alignment | `npm install @brajesh31-dev/forge-stamp-alignment` | `<forge-stamp-alignment>` |
