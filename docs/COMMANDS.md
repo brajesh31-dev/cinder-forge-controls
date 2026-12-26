@@ -60,3 +60,6 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Tool Swap | `npm install @brajesh31-dev/forge-tool-swap` | `<forge-tool-swap>` |
 | Coal Allocation | `npm install @brajesh31-dev/forge-coal-allocation` | `<forge-coal-allocation>` |
 | Forge Capacity | `npm install @brajesh31-dev/forge-capacity` | `<forge-capacity>` |
+| Draft Stamp | `npm install @brajesh31-dev/forge-draft-stamp` | `<forge-draft-stamp>` |
+| Review Ingot | `npm install @brajesh31-dev/forge-review-ingot` | `<forge-review-ingot>` |
+| Final Strike | `npm install @brajesh31-dev/forge-final-strike` | `<forge-final-strike>` |
