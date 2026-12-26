@@ -55,7 +55,11 @@
     "./forge-tool-tags": "./controls/forge-tool-tags.js",
     "./forge-local-file-tongs": "./controls/forge-local-file-tongs.js",
     "./forge-metal-json-check": "./controls/forge-metal-json-check.js",
-    "./forge-csv-export": "./controls/forge-csv-export.js"
+    "./forge-csv-export": "./controls/forge-csv-export.js",
+    "./forge-rack-reorder": "./controls/forge-rack-reorder.js",
+    "./forge-tool-swap": "./controls/forge-tool-swap.js",
+    "./forge-coal-allocation": "./controls/forge-coal-allocation.js",
+    "./forge-capacity": "./controls/forge-capacity.js"
   },
   "files": [
     "controls",
