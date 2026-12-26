@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-10 of 53 planned controls. This number describes the source catalog, not release status.
+14 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -19,6 +19,10 @@
 | 8 | [Forge Radio](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-radio) | Select a real die shape and engage its metal press. |
 | 9 | [Split Jaw Range](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-split-jaw-range) | Two native ranges control constrained jaws and never cross. |
 | 10 | [Iron Disclosure](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-iron-disclosure) | A hinged metal lid opens actual native disclosure content and closes with Escape. |
+| 11 | [Rivet Bookmark](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-rivet-bookmark) | A real bookmark seats a rivet in a metal plate; toggling off removes it. |
+| 12 | [Strike Confirm](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-strike-confirm) | A local confirm/revoke presses a real approval seal into the workpiece. |
+| 13 | [Ember Cancel](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-ember-cancel) | Real pending/cancel state cools a glowing ember, with explicit restoration. |
+| 14 | [Hammer Undo](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-hammer-undo) | Undo and redo move through three actual workpiece stage IDs and corresponding geometry. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
