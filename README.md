@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-22 of 53 planned controls. This number describes the source catalog, not release status.
+26 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -31,6 +31,10 @@
 | 20 | [Alloy Choice](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-alloy-choice) | Choose an actual alloy ID and display its corresponding illustrative material color. |
 | 21 | [Heat Tint](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-heat-tint) | A native hex color changes the actual hot-metal tint, not a measured temperature. |
 | 22 | [Iron Opacity](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-iron-opacity) | A native percentage controls the actual metal overlay transparency. |
+| 23 | [Hammer Height](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-hammer-height) | Selected millimeter clearance changes the illustrated real hammer position. |
+| 24 | [Metal Thickness](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-metal-thickness) | Actual selected thickness controls the metal cross-section and measuring jaw. |
+| 25 | [Tongs Angle](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-tongs-angle) | Native degree input rotates the two forged jaw arms symmetrically. |
+| 26 | [Metal Contrast](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-metal-contrast) | Calculates genuine WCAG relative luminance contrast for selected label and plate colors. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
