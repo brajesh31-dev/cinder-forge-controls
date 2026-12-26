@@ -13,5 +13,9 @@ export const ITEMS=[
 {"slug": "forge-rivet-bookmark", "tag": "forge-rivet-bookmark", "title": "Rivet Bookmark", "description": "A real bookmark seats a rivet in a metal plate; toggling off removes it."},
 {"slug": "forge-strike-confirm", "tag": "forge-strike-confirm", "title": "Strike Confirm", "description": "A local confirm/revoke presses a real approval seal into the workpiece."},
 {"slug": "forge-ember-cancel", "tag": "forge-ember-cancel", "title": "Ember Cancel", "description": "Real pending/cancel state cools a glowing ember, with explicit restoration."},
-{"slug": "forge-hammer-undo", "tag": "forge-hammer-undo", "title": "Hammer Undo", "description": "Undo and redo move through three actual workpiece stage IDs and corresponding geometry."}
+{"slug": "forge-hammer-undo", "tag": "forge-hammer-undo", "title": "Hammer Undo", "description": "Undo and redo move through three actual workpiece stage IDs and corresponding geometry."},
+{"slug": "forge-ingot-progress", "tag": "forge-ingot-progress", "title": "Ingot Progress", "description": "The supplied progress percentage controls actual ingot color coverage and native progress."},
+{"slug": "forge-coal-counter", "tag": "forge-coal-counter", "title": "Coal Counter", "description": "Real bounded coal count fills or clears individual coal pieces."},
+{"slug": "forge-die-segments", "tag": "forge-die-segments", "title": "Die Segments", "description": "Native selection sets one of three real die textures, moving the selector plate."},
+{"slug": "forge-crucible-volume", "tag": "forge-crucible-volume", "title": "Crucible Volume", "description": "Actual percentage fills the clipped crucible without simulated measurements."}
 ];
