@@ -20,3 +20,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Forge Radio | `npm install @brajesh31-dev/forge-radio` | `<forge-radio>` |
 | Split Jaw Range | `npm install @brajesh31-dev/forge-split-jaw-range` | `<forge-split-jaw-range>` |
 | Iron Disclosure | `npm install @brajesh31-dev/forge-iron-disclosure` | `<forge-iron-disclosure>` |
+| Rivet Bookmark | `npm install @brajesh31-dev/forge-rivet-bookmark` | `<forge-rivet-bookmark>` |
+| Strike Confirm | `npm install @brajesh31-dev/forge-strike-confirm` | `<forge-strike-confirm>` |
+| Ember Cancel | `npm install @brajesh31-dev/forge-ember-cancel` | `<forge-ember-cancel>` |
+| Hammer Undo | `npm install @brajesh31-dev/forge-hammer-undo` | `<forge-hammer-undo>` |
