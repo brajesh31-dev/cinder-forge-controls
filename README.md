@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-14 of 53 planned controls. This number describes the source catalog, not release status.
+18 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -23,6 +23,10 @@
 | 12 | [Strike Confirm](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-strike-confirm) | A local confirm/revoke presses a real approval seal into the workpiece. |
 | 13 | [Ember Cancel](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-ember-cancel) | Real pending/cancel state cools a glowing ember, with explicit restoration. |
 | 14 | [Hammer Undo](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-hammer-undo) | Undo and redo move through three actual workpiece stage IDs and corresponding geometry. |
+| 15 | [Ingot Progress](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-ingot-progress) | The supplied progress percentage controls actual ingot color coverage and native progress. |
+| 16 | [Coal Counter](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-coal-counter) | Real bounded coal count fills or clears individual coal pieces. |
+| 17 | [Die Segments](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-die-segments) | Native selection sets one of three real die textures, moving the selector plate. |
+| 18 | [Crucible Volume](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-crucible-volume) | Actual percentage fills the clipped crucible without simulated measurements. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
