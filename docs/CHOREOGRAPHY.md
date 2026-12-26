@@ -14,3 +14,5 @@ Damper rotation follows the real selected draft percentage. Alloy surfaces chang
 Hammer clearance raises the head on an actual guide, thickness changes the cross-section and caliper jaw, tongs move symmetrically around their pivot. Metal Contrast displays the exact text/background choices and reports the real ratio.
 
 The focus gauge sharpens only the selected metal tool detail. A blank tray fills exactly the entered count; rivet spacing changes real layout, and stamp alignment moves actual slotted text.
+
+The tab plate slides to its actual active panel; chain links retract toward an ancestor; folding handle opens real selectable content; search shows only actual matching tools.
