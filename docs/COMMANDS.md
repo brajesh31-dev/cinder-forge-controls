@@ -44,3 +44,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Chain Breadcrumb | `npm install @brajesh31-dev/forge-chain-breadcrumb` | `<forge-chain-breadcrumb>` |
 | Folding Tool Menu | `npm install @brajesh31-dev/forge-folding-tool-menu` | `<forge-folding-tool-menu>` |
 | Tool Search | `npm install @brajesh31-dev/forge-tool-search` | `<forge-tool-search>` |
+| Ingot Page | `npm install @brajesh31-dev/forge-ingot-page` | `<forge-ingot-page>` |
+| Anvil Return | `npm install @brajesh31-dev/forge-anvil-return` | `<forge-anvil-return>` |
+| Steel Filter | `npm install @brajesh31-dev/forge-steel-filter` | `<forge-steel-filter>` |
+| Quench Timer | `npm install @brajesh31-dev/forge-quench-timer` | `<forge-quench-timer>` |
