@@ -1,0 +1,2 @@
+# Release process
+The v0.1.0 source target contains 53 independent controls and one umbrella. Run static validation, each viewport/motion browser combination, offline tar assembly and actual installation. Confirm exact source bytes, zero runtime dependencies, and npm security audit. Upload 54 immutable .tgz archives plus SHA256SUMS to GitHub release, then publish the exact archives to GitHub Packages and verify SHA512 on every version. Never overwrite an existing version or retry an accepted publish; bounded registry reads only. Public npmjs is outside the release.
