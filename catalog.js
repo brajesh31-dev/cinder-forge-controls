@@ -25,5 +25,9 @@ export const ITEMS=[
 {"slug": "forge-hammer-height", "tag": "forge-hammer-height", "title": "Hammer Height", "description": "Selected millimeter clearance changes the illustrated real hammer position."},
 {"slug": "forge-metal-thickness", "tag": "forge-metal-thickness", "title": "Metal Thickness", "description": "Actual selected thickness controls the metal cross-section and measuring jaw."},
 {"slug": "forge-tongs-angle", "tag": "forge-tongs-angle", "title": "Tongs Angle", "description": "Native degree input rotates the two forged jaw arms symmetrically."},
-{"slug": "forge-metal-contrast", "tag": "forge-metal-contrast", "title": "Metal Contrast", "description": "Calculates genuine WCAG relative luminance contrast for selected label and plate colors."}
+{"slug": "forge-metal-contrast", "tag": "forge-metal-contrast", "title": "Metal Contrast", "description": "Calculates genuine WCAG relative luminance contrast for selected label and plate colors."},
+{"slug": "forge-focus-gauge", "tag": "forge-focus-gauge", "title": "Focus Gauge", "description": "Native focus-plane selection changes real blur on individual metallic details."},
+{"slug": "forge-quantity", "tag": "forge-quantity", "title": "Forge Quantity", "description": "Editable bounded quantity fills the exact number of local blank slots."},
+{"slug": "forge-rivet-spacing", "tag": "forge-rivet-spacing", "title": "Rivet Spacing", "description": "Controls the actual CSS gap between four metal rivets."},
+{"slug": "forge-stamp-alignment", "tag": "forge-stamp-alignment", "title": "Stamp Alignment", "description": "Native choice applies actual content alignment in the stamped plate."}
 ];
