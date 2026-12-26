@@ -24,3 +24,5 @@ The stopwatch needle turns from real elapsed time. Work Date inscribes the real 
 Metal tags show real normalized names. Tongs grip the actual selected file token and release on clear without uploading. The JSON inspection seal marks valid local records; the export sheet lifts only when a real download is requested.
 
 Rack tools move in the actual order, two original tools swap slots, coal pieces distribute a fixed total, and storage slots only fill with valid capacity. All reversals change real submitted form state.
+
+The draft label floats until applied, review seals the precise selected material and quantity, and the final hammer travels through a raised draft, reviewed midpoint, and struck confirmation. Editing or undo returns to the original raised state and invalidates the confirmed snapshot.
