@@ -40,3 +40,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Forge Quantity | `npm install @brajesh31-dev/forge-quantity` | `<forge-quantity>` |
 | Rivet Spacing | `npm install @brajesh31-dev/forge-rivet-spacing` | `<forge-rivet-spacing>` |
 | Stamp Alignment | `npm install @brajesh31-dev/forge-stamp-alignment` | `<forge-stamp-alignment>` |
+| Forge Tabs | `npm install @brajesh31-dev/forge-tabs` | `<forge-tabs>` |
+| Chain Breadcrumb | `npm install @brajesh31-dev/forge-chain-breadcrumb` | `<forge-chain-breadcrumb>` |
+| Folding Tool Menu | `npm install @brajesh31-dev/forge-folding-tool-menu` | `<forge-folding-tool-menu>` |
+| Tool Search | `npm install @brajesh31-dev/forge-tool-search` | `<forge-tool-search>` |
