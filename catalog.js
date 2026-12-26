@@ -45,5 +45,9 @@ export const ITEMS=[
 {"slug": "forge-tool-tags", "tag": "forge-tool-tags", "title": "Tool Tags", "description": "Add and remove normalized unique local tool tags in a metal rack."},
 {"slug": "forge-local-file-tongs", "tag": "forge-local-file-tongs", "title": "Local File Tongs", "description": "Select and clear a genuine local File; native form value, no upload."},
 {"slug": "forge-metal-json-check", "tag": "forge-metal-json-check", "title": "Metal JSON Check", "description": "Validates actual structured local metal records with positive integer quantities."},
-{"slug": "forge-csv-export", "tag": "forge-csv-export", "title": "Forge CSV Export", "description": "Downloads exact local records as formula-safe CSV or JSON."}
+{"slug": "forge-csv-export", "tag": "forge-csv-export", "title": "Forge CSV Export", "description": "Downloads exact local records as formula-safe CSV or JSON."},
+{"slug": "forge-rack-reorder", "tag": "forge-rack-reorder", "title": "Rack Reorder", "description": "Move actual tool records with buttons or drag; exact submitted order."},
+{"slug": "forge-tool-swap", "tag": "forge-tool-swap", "title": "Tool Swap", "description": "Swap two real tool assignments with reversible slot motion."},
+{"slug": "forge-coal-allocation", "tag": "forge-coal-allocation", "title": "Coal Allocation", "description": "Move actual coal units between two bins with conserved total of twelve."},
+{"slug": "forge-capacity", "tag": "forge-capacity", "title": "Forge Capacity", "description": "Native individual slot choices enforce maximum five occupied out of eight."}
 ];
