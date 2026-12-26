@@ -28,3 +28,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Coal Counter | `npm install @brajesh31-dev/forge-coal-counter` | `<forge-coal-counter>` |
 | Die Segments | `npm install @brajesh31-dev/forge-die-segments` | `<forge-die-segments>` |
 | Crucible Volume | `npm install @brajesh31-dev/forge-crucible-volume` | `<forge-crucible-volume>` |
+| Draft Air Dial | `npm install @brajesh31-dev/forge-draft-air-dial` | `<forge-draft-air-dial>` |
+| Alloy Choice | `npm install @brajesh31-dev/forge-alloy-choice` | `<forge-alloy-choice>` |
+| Heat Tint | `npm install @brajesh31-dev/forge-heat-tint` | `<forge-heat-tint>` |
+| Iron Opacity | `npm install @brajesh31-dev/forge-iron-opacity` | `<forge-iron-opacity>` |
