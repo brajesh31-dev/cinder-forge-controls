@@ -10,3 +10,5 @@ Rivet docks in a plate on bookmark, the metal seal lowers on confirmation, and b
 Ingot heating coverage is clipped to supplied progress, coal pieces reflect an exact count, the die plate travels to the real selected texture, and the crucible level follows the native range. None represents a live sensor.
 
 Damper rotation follows the real selected draft percentage. Alloy surfaces change their illustrated metallic color; Heat Tint applies the exact selected color, while Iron Opacity reveals the checkerboard according to native input state.
+
+Hammer clearance raises the head on an actual guide, thickness changes the cross-section and caliper jaw, tongs move symmetrically around their pivot. Metal Contrast displays the exact text/background choices and reports the real ratio.
