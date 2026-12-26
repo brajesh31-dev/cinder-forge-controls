@@ -24,3 +24,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Strike Confirm | `npm install @brajesh31-dev/forge-strike-confirm` | `<forge-strike-confirm>` |
 | Ember Cancel | `npm install @brajesh31-dev/forge-ember-cancel` | `<forge-ember-cancel>` |
 | Hammer Undo | `npm install @brajesh31-dev/forge-hammer-undo` | `<forge-hammer-undo>` |
+| Ingot Progress | `npm install @brajesh31-dev/forge-ingot-progress` | `<forge-ingot-progress>` |
+| Coal Counter | `npm install @brajesh31-dev/forge-coal-counter` | `<forge-coal-counter>` |
+| Die Segments | `npm install @brajesh31-dev/forge-die-segments` | `<forge-die-segments>` |
+| Crucible Volume | `npm install @brajesh31-dev/forge-crucible-volume` | `<forge-crucible-volume>` |
