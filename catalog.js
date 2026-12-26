@@ -29,5 +29,9 @@ export const ITEMS=[
 {"slug": "forge-focus-gauge", "tag": "forge-focus-gauge", "title": "Focus Gauge", "description": "Native focus-plane selection changes real blur on individual metallic details."},
 {"slug": "forge-quantity", "tag": "forge-quantity", "title": "Forge Quantity", "description": "Editable bounded quantity fills the exact number of local blank slots."},
 {"slug": "forge-rivet-spacing", "tag": "forge-rivet-spacing", "title": "Rivet Spacing", "description": "Controls the actual CSS gap between four metal rivets."},
-{"slug": "forge-stamp-alignment", "tag": "forge-stamp-alignment", "title": "Stamp Alignment", "description": "Native choice applies actual content alignment in the stamped plate."}
+{"slug": "forge-stamp-alignment", "tag": "forge-stamp-alignment", "title": "Stamp Alignment", "description": "Native choice applies actual content alignment in the stamped plate."},
+{"slug": "forge-tabs", "tag": "forge-tabs", "title": "Forge Tabs", "description": "Real accessible tabs expose slotted content with a sliding iron selector plate."},
+{"slug": "forge-chain-breadcrumb", "tag": "forge-chain-breadcrumb", "title": "Chain Breadcrumb", "description": "Navigate actual local tool ancestry; chain links attach and retract with depth."},
+{"slug": "forge-folding-tool-menu", "tag": "forge-folding-tool-menu", "title": "Folding Tool Menu", "description": "Native disclosure selects a real local action and closes with Escape."},
+{"slug": "forge-tool-search", "tag": "forge-tool-search", "title": "Tool Search", "description": "Filters an actual local tool record list and displays the exact match count."}
 ];
