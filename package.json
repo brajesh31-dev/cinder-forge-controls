@@ -43,7 +43,11 @@
     "./forge-tabs": "./controls/forge-tabs.js",
     "./forge-chain-breadcrumb": "./controls/forge-chain-breadcrumb.js",
     "./forge-folding-tool-menu": "./controls/forge-folding-tool-menu.js",
-    "./forge-tool-search": "./controls/forge-tool-search.js"
+    "./forge-tool-search": "./controls/forge-tool-search.js",
+    "./forge-ingot-page": "./controls/forge-ingot-page.js",
+    "./forge-anvil-return": "./controls/forge-anvil-return.js",
+    "./forge-steel-filter": "./controls/forge-steel-filter.js",
+    "./forge-quench-timer": "./controls/forge-quench-timer.js"
   },
   "files": [
     "controls",
