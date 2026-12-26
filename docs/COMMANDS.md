@@ -52,3 +52,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Work Date | `npm install @brajesh31-dev/forge-work-date` | `<forge-work-date>` |
 | Metal Compare | `npm install @brajesh31-dev/forge-metal-compare` | `<forge-metal-compare>` |
 | Stamp Text | `npm install @brajesh31-dev/forge-stamp-text` | `<forge-stamp-text>` |
+| Tool Tags | `npm install @brajesh31-dev/forge-tool-tags` | `<forge-tool-tags>` |
+| Local File Tongs | `npm install @brajesh31-dev/forge-local-file-tongs` | `<forge-local-file-tongs>` |
+| Metal JSON Check | `npm install @brajesh31-dev/forge-metal-json-check` | `<forge-metal-json-check>` |
+| Forge CSV Export | `npm install @brajesh31-dev/forge-csv-export` | `<forge-csv-export>` |
