@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-38 of 53 planned controls. This number describes the source catalog, not release status.
+42 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -47,6 +47,10 @@
 | 36 | [Anvil Return](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-anvil-return) | Return to top of an actual local scroll region; exact scroll offset submitted. |
 | 37 | [Steel Filter](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-steel-filter) | Native category choice filters actual supplied metal inventory. |
 | 38 | [Quench Timer](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-quench-timer) | A real monotonic countdown cools the illustrated blank, supports pause and restart. |
+| 39 | [Strike Stopwatch](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-strike-stopwatch) | Tracks actual monotonic elapsed milliseconds and supports pause and reset. |
+| 40 | [Work Date](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-work-date) | Native calendar date sets the actual inscribed label and weekday. |
+| 41 | [Metal Compare](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-metal-compare) | Actual native range clips two original rough and finished metal illustrations. |
+| 42 | [Stamp Text](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-stamp-text) | Edits actual plain-text inscription, not pre-rendered copy. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
