@@ -48,3 +48,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Anvil Return | `npm install @brajesh31-dev/forge-anvil-return` | `<forge-anvil-return>` |
 | Steel Filter | `npm install @brajesh31-dev/forge-steel-filter` | `<forge-steel-filter>` |
 | Quench Timer | `npm install @brajesh31-dev/forge-quench-timer` | `<forge-quench-timer>` |
+| Strike Stopwatch | `npm install @brajesh31-dev/forge-strike-stopwatch` | `<forge-strike-stopwatch>` |
+| Work Date | `npm install @brajesh31-dev/forge-work-date` | `<forge-work-date>` |
+| Metal Compare | `npm install @brajesh31-dev/forge-metal-compare` | `<forge-metal-compare>` |
+| Stamp Text | `npm install @brajesh31-dev/forge-stamp-text` | `<forge-stamp-text>` |
