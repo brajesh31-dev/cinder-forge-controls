@@ -27,7 +27,11 @@
     "./forge-ingot-progress": "./controls/forge-ingot-progress.js",
     "./forge-coal-counter": "./controls/forge-coal-counter.js",
     "./forge-die-segments": "./controls/forge-die-segments.js",
-    "./forge-crucible-volume": "./controls/forge-crucible-volume.js"
+    "./forge-crucible-volume": "./controls/forge-crucible-volume.js",
+    "./forge-draft-air-dial": "./controls/forge-draft-air-dial.js",
+    "./forge-alloy-choice": "./controls/forge-alloy-choice.js",
+    "./forge-heat-tint": "./controls/forge-heat-tint.js",
+    "./forge-iron-opacity": "./controls/forge-iron-opacity.js"
   },
   "files": [
     "controls",
