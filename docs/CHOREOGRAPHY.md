@@ -8,3 +8,5 @@ The cog rotates one indexed tooth per real step. Native die selection engages on
 Rivet docks in a plate on bookmark, the metal seal lowers on confirmation, and both release on reversal. Ember cooling is bound to cancellation and restore, not a sensor. Hammer Undo moves through the original geometrical workpiece shapes on actual history movement.
 
 Ingot heating coverage is clipped to supplied progress, coal pieces reflect an exact count, the die plate travels to the real selected texture, and the crucible level follows the native range. None represents a live sensor.
+
+Damper rotation follows the real selected draft percentage. Alloy surfaces change their illustrated metallic color; Heat Tint applies the exact selected color, while Iron Opacity reveals the checkerboard according to native input state.
