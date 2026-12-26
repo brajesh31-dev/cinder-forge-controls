@@ -31,7 +31,11 @@
     "./forge-draft-air-dial": "./controls/forge-draft-air-dial.js",
     "./forge-alloy-choice": "./controls/forge-alloy-choice.js",
     "./forge-heat-tint": "./controls/forge-heat-tint.js",
-    "./forge-iron-opacity": "./controls/forge-iron-opacity.js"
+    "./forge-iron-opacity": "./controls/forge-iron-opacity.js",
+    "./forge-hammer-height": "./controls/forge-hammer-height.js",
+    "./forge-metal-thickness": "./controls/forge-metal-thickness.js",
+    "./forge-tongs-angle": "./controls/forge-tongs-angle.js",
+    "./forge-metal-contrast": "./controls/forge-metal-contrast.js"
   },
   "files": [
     "controls",
