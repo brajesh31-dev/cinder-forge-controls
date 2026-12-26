@@ -17,5 +17,9 @@ export const ITEMS=[
 {"slug": "forge-ingot-progress", "tag": "forge-ingot-progress", "title": "Ingot Progress", "description": "The supplied progress percentage controls actual ingot color coverage and native progress."},
 {"slug": "forge-coal-counter", "tag": "forge-coal-counter", "title": "Coal Counter", "description": "Real bounded coal count fills or clears individual coal pieces."},
 {"slug": "forge-die-segments", "tag": "forge-die-segments", "title": "Die Segments", "description": "Native selection sets one of three real die textures, moving the selector plate."},
-{"slug": "forge-crucible-volume", "tag": "forge-crucible-volume", "title": "Crucible Volume", "description": "Actual percentage fills the clipped crucible without simulated measurements."}
+{"slug": "forge-crucible-volume", "tag": "forge-crucible-volume", "title": "Crucible Volume", "description": "Actual percentage fills the clipped crucible without simulated measurements."},
+{"slug": "forge-draft-air-dial", "tag": "forge-draft-air-dial", "title": "Draft Air Dial", "description": "Real selected draft percentage turns an original furnace damper."},
+{"slug": "forge-alloy-choice", "tag": "forge-alloy-choice", "title": "Alloy Choice", "description": "Choose an actual alloy ID and display its corresponding illustrative material color."},
+{"slug": "forge-heat-tint", "tag": "forge-heat-tint", "title": "Heat Tint", "description": "A native hex color changes the actual hot-metal tint, not a measured temperature."},
+{"slug": "forge-iron-opacity", "tag": "forge-iron-opacity", "title": "Iron Opacity", "description": "A native percentage controls the actual metal overlay transparency."}
 ];
