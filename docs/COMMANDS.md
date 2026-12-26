@@ -32,3 +32,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Alloy Choice | `npm install @brajesh31-dev/forge-alloy-choice` | `<forge-alloy-choice>` |
 | Heat Tint | `npm install @brajesh31-dev/forge-heat-tint` | `<forge-heat-tint>` |
 | Iron Opacity | `npm install @brajesh31-dev/forge-iron-opacity` | `<forge-iron-opacity>` |
+| Hammer Height | `npm install @brajesh31-dev/forge-hammer-height` | `<forge-hammer-height>` |
+| Metal Thickness | `npm install @brajesh31-dev/forge-metal-thickness` | `<forge-metal-thickness>` |
+| Tongs Angle | `npm install @brajesh31-dev/forge-tongs-angle` | `<forge-tongs-angle>` |
+| Metal Contrast | `npm install @brajesh31-dev/forge-metal-contrast` | `<forge-metal-contrast>` |
