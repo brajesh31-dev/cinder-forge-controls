@@ -23,7 +23,11 @@
     "./forge-rivet-bookmark": "./controls/forge-rivet-bookmark.js",
     "./forge-strike-confirm": "./controls/forge-strike-confirm.js",
     "./forge-ember-cancel": "./controls/forge-ember-cancel.js",
-    "./forge-hammer-undo": "./controls/forge-hammer-undo.js"
+    "./forge-hammer-undo": "./controls/forge-hammer-undo.js",
+    "./forge-ingot-progress": "./controls/forge-ingot-progress.js",
+    "./forge-coal-counter": "./controls/forge-coal-counter.js",
+    "./forge-die-segments": "./controls/forge-die-segments.js",
+    "./forge-crucible-volume": "./controls/forge-crucible-volume.js"
   },
   "files": [
     "controls",
