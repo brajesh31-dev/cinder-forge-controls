@@ -16,3 +16,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Hammer Hold | `npm install @brajesh31-dev/forge-hammer-hold` | `<forge-hammer-hold>` |
 | Quench Toggle | `npm install @brajesh31-dev/forge-quench-toggle` | `<forge-quench-toggle>` |
 | Punch Rating | `npm install @brajesh31-dev/forge-punch-rating` | `<forge-punch-rating>` |
+| Cog Stepper | `npm install @brajesh31-dev/forge-cog-stepper` | `<forge-cog-stepper>` |
+| Forge Radio | `npm install @brajesh31-dev/forge-radio` | `<forge-radio>` |
+| Split Jaw Range | `npm install @brajesh31-dev/forge-split-jaw-range` | `<forge-split-jaw-range>` |
+| Iron Disclosure | `npm install @brajesh31-dev/forge-iron-disclosure` | `<forge-iron-disclosure>` |
