@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-50 of 53 planned controls. This number describes the source catalog, not release status.
+53 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -59,6 +59,9 @@
 | 48 | [Tool Swap](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-tool-swap) | Swap two real tool assignments with reversible slot motion. |
 | 49 | [Coal Allocation](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-coal-allocation) | Move actual coal units between two bins with conserved total of twelve. |
 | 50 | [Forge Capacity](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-capacity) | Native individual slot choices enforce maximum five occupied out of eight. |
+| 51 | [Draft Stamp](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-draft-stamp) | Draft inscription stays separate from committed label until explicitly applied. |
+| 52 | [Review Ingot](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-review-ingot) | Review an actual material and quantity snapshot; any edit invalidates it. |
+| 53 | [Final Strike](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-final-strike) | A real local review then confirmation lowers the hammer; edit or undo revokes the actual snapshot. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
