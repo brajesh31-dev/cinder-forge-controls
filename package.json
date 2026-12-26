@@ -51,7 +51,11 @@
     "./forge-strike-stopwatch": "./controls/forge-strike-stopwatch.js",
     "./forge-work-date": "./controls/forge-work-date.js",
     "./forge-metal-compare": "./controls/forge-metal-compare.js",
-    "./forge-stamp-text": "./controls/forge-stamp-text.js"
+    "./forge-stamp-text": "./controls/forge-stamp-text.js",
+    "./forge-tool-tags": "./controls/forge-tool-tags.js",
+    "./forge-local-file-tongs": "./controls/forge-local-file-tongs.js",
+    "./forge-metal-json-check": "./controls/forge-metal-json-check.js",
+    "./forge-csv-export": "./controls/forge-csv-export.js"
   },
   "files": [
     "controls",
