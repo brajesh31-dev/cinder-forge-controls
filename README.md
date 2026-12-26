@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-30 of 53 planned controls. This number describes the source catalog, not release status.
+34 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -39,6 +39,10 @@
 | 28 | [Forge Quantity](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-quantity) | Editable bounded quantity fills the exact number of local blank slots. |
 | 29 | [Rivet Spacing](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-rivet-spacing) | Controls the actual CSS gap between four metal rivets. |
 | 30 | [Stamp Alignment](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-stamp-alignment) | Native choice applies actual content alignment in the stamped plate. |
+| 31 | [Forge Tabs](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-tabs) | Real accessible tabs expose slotted content with a sliding iron selector plate. |
+| 32 | [Chain Breadcrumb](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-chain-breadcrumb) | Navigate actual local tool ancestry; chain links attach and retract with depth. |
+| 33 | [Folding Tool Menu](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-folding-tool-menu) | Native disclosure selects a real local action and closes with Escape. |
+| 34 | [Tool Search](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-tool-search) | Filters an actual local tool record list and displays the exact match count. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
