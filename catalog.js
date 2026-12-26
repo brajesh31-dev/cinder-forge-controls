@@ -9,5 +9,9 @@ export const ITEMS=[
 {"slug": "forge-cog-stepper", "tag": "forge-cog-stepper", "title": "Cog Stepper", "description": "Bounded integer stepper turns a genuine indexed gear position."},
 {"slug": "forge-radio", "tag": "forge-radio", "title": "Forge Radio", "description": "Select a real die shape and engage its metal press."},
 {"slug": "forge-split-jaw-range", "tag": "forge-split-jaw-range", "title": "Split Jaw Range", "description": "Two native ranges control constrained jaws and never cross."},
-{"slug": "forge-iron-disclosure", "tag": "forge-iron-disclosure", "title": "Iron Disclosure", "description": "A hinged metal lid opens actual native disclosure content and closes with Escape."}
+{"slug": "forge-iron-disclosure", "tag": "forge-iron-disclosure", "title": "Iron Disclosure", "description": "A hinged metal lid opens actual native disclosure content and closes with Escape."},
+{"slug": "forge-rivet-bookmark", "tag": "forge-rivet-bookmark", "title": "Rivet Bookmark", "description": "A real bookmark seats a rivet in a metal plate; toggling off removes it."},
+{"slug": "forge-strike-confirm", "tag": "forge-strike-confirm", "title": "Strike Confirm", "description": "A local confirm/revoke presses a real approval seal into the workpiece."},
+{"slug": "forge-ember-cancel", "tag": "forge-ember-cancel", "title": "Ember Cancel", "description": "Real pending/cancel state cools a glowing ember, with explicit restoration."},
+{"slug": "forge-hammer-undo", "tag": "forge-hammer-undo", "title": "Hammer Undo", "description": "Undo and redo move through three actual workpiece stage IDs and corresponding geometry."}
 ];
