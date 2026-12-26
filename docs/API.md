@@ -5,3 +5,4 @@ Native form-associated custom elements with a name attribute. Anvil Switch submi
 - Rivet Bookmark and Strike Confirm: boolean checked/confirmed and string value, local state only. Ember Cancel: pending/canceled. Hammer Undo: blank/rough/finished history with exact undo/redo bounds.
 - Ingot Progress: supplied integer percent 0–100. Coal Counter: 0–10 integer. Die Segments: fine/medium/coarse. Crucible Volume: percentage 0–100, selected local value only.
 - Draft Air Dial: 0–100 integer percentage. Alloy Choice: steel/copper/bronze/brass, illustrative color getter. Heat Tint: actual hex string. Iron Opacity: integer 0–100.
+- Hammer Height: integer clearance 0–100 mm. Metal Thickness: integer 1–20 mm. Tongs Angle: 0–60 degrees. Metal Contrast: JSON foreground/background hex, ratio getter accurately evaluates sRGB relative luminance.
