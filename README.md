@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-46 of 53 planned controls. This number describes the source catalog, not release status.
+50 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -55,6 +55,10 @@
 | 44 | [Local File Tongs](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-local-file-tongs) | Select and clear a genuine local File; native form value, no upload. |
 | 45 | [Metal JSON Check](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-metal-json-check) | Validates actual structured local metal records with positive integer quantities. |
 | 46 | [Forge CSV Export](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-csv-export) | Downloads exact local records as formula-safe CSV or JSON. |
+| 47 | [Rack Reorder](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-rack-reorder) | Move actual tool records with buttons or drag; exact submitted order. |
+| 48 | [Tool Swap](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-tool-swap) | Swap two real tool assignments with reversible slot motion. |
+| 49 | [Coal Allocation](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-coal-allocation) | Move actual coal units between two bins with conserved total of twelve. |
+| 50 | [Forge Capacity](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-capacity) | Native individual slot choices enforce maximum five occupied out of eight. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
