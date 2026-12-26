@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-18 of 53 planned controls. This number describes the source catalog, not release status.
+22 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -27,6 +27,10 @@
 | 16 | [Coal Counter](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-coal-counter) | Real bounded coal count fills or clears individual coal pieces. |
 | 17 | [Die Segments](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-die-segments) | Native selection sets one of three real die textures, moving the selector plate. |
 | 18 | [Crucible Volume](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-crucible-volume) | Actual percentage fills the clipped crucible without simulated measurements. |
+| 19 | [Draft Air Dial](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-draft-air-dial) | Real selected draft percentage turns an original furnace damper. |
+| 20 | [Alloy Choice](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-alloy-choice) | Choose an actual alloy ID and display its corresponding illustrative material color. |
+| 21 | [Heat Tint](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-heat-tint) | A native hex color changes the actual hot-metal tint, not a measured temperature. |
+| 22 | [Iron Opacity](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-iron-opacity) | A native percentage controls the actual metal overlay transparency. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
