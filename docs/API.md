@@ -4,3 +4,4 @@ Native form-associated custom elements with a name attribute. Anvil Switch submi
 - Cog Stepper: 0–12 integer. Forge Radio: round/square/hex. Split Jaw Range: JSON lower/upper bounds 0–100, bounds getter. Iron Disclosure: boolean open, string true/false form value, native slot content.
 - Rivet Bookmark and Strike Confirm: boolean checked/confirmed and string value, local state only. Ember Cancel: pending/canceled. Hammer Undo: blank/rough/finished history with exact undo/redo bounds.
 - Ingot Progress: supplied integer percent 0–100. Coal Counter: 0–10 integer. Die Segments: fine/medium/coarse. Crucible Volume: percentage 0–100, selected local value only.
+- Draft Air Dial: 0–100 integer percentage. Alloy Choice: steel/copper/bronze/brass, illustrative color getter. Heat Tint: actual hex string. Iron Opacity: integer 0–100.
