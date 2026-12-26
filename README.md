@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-26 of 53 planned controls. This number describes the source catalog, not release status.
+30 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -35,6 +35,10 @@
 | 24 | [Metal Thickness](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-metal-thickness) | Actual selected thickness controls the metal cross-section and measuring jaw. |
 | 25 | [Tongs Angle](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-tongs-angle) | Native degree input rotates the two forged jaw arms symmetrically. |
 | 26 | [Metal Contrast](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-metal-contrast) | Calculates genuine WCAG relative luminance contrast for selected label and plate colors. |
+| 27 | [Focus Gauge](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-focus-gauge) | Native focus-plane selection changes real blur on individual metallic details. |
+| 28 | [Forge Quantity](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-quantity) | Editable bounded quantity fills the exact number of local blank slots. |
+| 29 | [Rivet Spacing](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-rivet-spacing) | Controls the actual CSS gap between four metal rivets. |
+| 30 | [Stamp Alignment](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-stamp-alignment) | Native choice applies actual content alignment in the stamped plate. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
