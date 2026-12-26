@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-42 of 53 planned controls. This number describes the source catalog, not release status.
+46 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -51,6 +51,10 @@
 | 40 | [Work Date](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-work-date) | Native calendar date sets the actual inscribed label and weekday. |
 | 41 | [Metal Compare](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-metal-compare) | Actual native range clips two original rough and finished metal illustrations. |
 | 42 | [Stamp Text](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-stamp-text) | Edits actual plain-text inscription, not pre-rendered copy. |
+| 43 | [Tool Tags](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-tool-tags) | Add and remove normalized unique local tool tags in a metal rack. |
+| 44 | [Local File Tongs](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-local-file-tongs) | Select and clear a genuine local File; native form value, no upload. |
+| 45 | [Metal JSON Check](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-metal-json-check) | Validates actual structured local metal records with positive integer quantities. |
+| 46 | [Forge CSV Export](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-csv-export) | Downloads exact local records as formula-safe CSV or JSON. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
