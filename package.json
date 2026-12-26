@@ -47,7 +47,11 @@
     "./forge-ingot-page": "./controls/forge-ingot-page.js",
     "./forge-anvil-return": "./controls/forge-anvil-return.js",
     "./forge-steel-filter": "./controls/forge-steel-filter.js",
-    "./forge-quench-timer": "./controls/forge-quench-timer.js"
+    "./forge-quench-timer": "./controls/forge-quench-timer.js",
+    "./forge-strike-stopwatch": "./controls/forge-strike-stopwatch.js",
+    "./forge-work-date": "./controls/forge-work-date.js",
+    "./forge-metal-compare": "./controls/forge-metal-compare.js",
+    "./forge-stamp-text": "./controls/forge-stamp-text.js"
   },
   "files": [
     "controls",
