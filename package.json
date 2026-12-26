@@ -15,7 +15,11 @@
     "./forge-tongs-check": "./controls/forge-tongs-check.js",
     "./forge-hammer-hold": "./controls/forge-hammer-hold.js",
     "./forge-quench-toggle": "./controls/forge-quench-toggle.js",
-    "./forge-punch-rating": "./controls/forge-punch-rating.js"
+    "./forge-punch-rating": "./controls/forge-punch-rating.js",
+    "./forge-cog-stepper": "./controls/forge-cog-stepper.js",
+    "./forge-radio": "./controls/forge-radio.js",
+    "./forge-split-jaw-range": "./controls/forge-split-jaw-range.js",
+    "./forge-iron-disclosure": "./controls/forge-iron-disclosure.js"
   },
   "files": [
     "controls",
