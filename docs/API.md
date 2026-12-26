@@ -2,3 +2,4 @@
 Native form-associated custom elements with a name attribute. Anvil Switch submits string true/false; Bellows Range submits exact integer 0–100; Tongs Check submits string true/false. Reset restores canonical defaults.
 - Hammer Hold: count integer, 800ms uninterrupted press then release increments. Quench Toggle: boolean checked, string value. Punch Rating: native integer 1–5.
 - Cog Stepper: 0–12 integer. Forge Radio: round/square/hex. Split Jaw Range: JSON lower/upper bounds 0–100, bounds getter. Iron Disclosure: boolean open, string true/false form value, native slot content.
+- Rivet Bookmark and Strike Confirm: boolean checked/confirmed and string value, local state only. Ember Cancel: pending/canceled. Hammer Undo: blank/rough/finished history with exact undo/redo bounds.
