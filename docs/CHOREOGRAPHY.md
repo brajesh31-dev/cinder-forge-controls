@@ -18,3 +18,5 @@ The focus gauge sharpens only the selected metal tool detail. A blank tray fills
 The tab plate slides to its actual active panel; chain links retract toward an ancestor; folding handle opens real selectable content; search shows only actual matching tools.
 
 An ingot marks the actual page, the return hammer moves with the real scroll offset, and alloy filter shows matched records. Quench timer changes steam opacity and metal color according to measured local elapsed time; no sensor data is fabricated.
+
+The stopwatch needle turns from real elapsed time. Work Date inscribes the real native date. The metal comparison blade clips the finishing layer to the selected split, and stamp text reflects actual input without HTML interpretation.
