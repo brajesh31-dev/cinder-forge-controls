@@ -37,5 +37,9 @@ export const ITEMS=[
 {"slug": "forge-ingot-page", "tag": "forge-ingot-page", "title": "Ingot Page", "description": "Real local record pagination changes the visible ingots."},
 {"slug": "forge-anvil-return", "tag": "forge-anvil-return", "title": "Anvil Return", "description": "Return to top of an actual local scroll region; exact scroll offset submitted."},
 {"slug": "forge-steel-filter", "tag": "forge-steel-filter", "title": "Steel Filter", "description": "Native category choice filters actual supplied metal inventory."},
-{"slug": "forge-quench-timer", "tag": "forge-quench-timer", "title": "Quench Timer", "description": "A real monotonic countdown cools the illustrated blank, supports pause and restart."}
+{"slug": "forge-quench-timer", "tag": "forge-quench-timer", "title": "Quench Timer", "description": "A real monotonic countdown cools the illustrated blank, supports pause and restart."},
+{"slug": "forge-strike-stopwatch", "tag": "forge-strike-stopwatch", "title": "Strike Stopwatch", "description": "Tracks actual monotonic elapsed milliseconds and supports pause and reset."},
+{"slug": "forge-work-date", "tag": "forge-work-date", "title": "Work Date", "description": "Native calendar date sets the actual inscribed label and weekday."},
+{"slug": "forge-metal-compare", "tag": "forge-metal-compare", "title": "Metal Compare", "description": "Actual native range clips two original rough and finished metal illustrations."},
+{"slug": "forge-stamp-text", "tag": "forge-stamp-text", "title": "Stamp Text", "description": "Edits actual plain-text inscription, not pre-rendered copy."}
 ];
