@@ -12,3 +12,5 @@ Ingot heating coverage is clipped to supplied progress, coal pieces reflect an e
 Damper rotation follows the real selected draft percentage. Alloy surfaces change their illustrated metallic color; Heat Tint applies the exact selected color, while Iron Opacity reveals the checkerboard according to native input state.
 
 Hammer clearance raises the head on an actual guide, thickness changes the cross-section and caliper jaw, tongs move symmetrically around their pivot. Metal Contrast displays the exact text/background choices and reports the real ratio.
+
+The focus gauge sharpens only the selected metal tool detail. A blank tray fills exactly the entered count; rivet spacing changes real layout, and stamp alignment moves actual slotted text.
