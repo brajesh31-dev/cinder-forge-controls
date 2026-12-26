@@ -35,7 +35,11 @@
     "./forge-hammer-height": "./controls/forge-hammer-height.js",
     "./forge-metal-thickness": "./controls/forge-metal-thickness.js",
     "./forge-tongs-angle": "./controls/forge-tongs-angle.js",
-    "./forge-metal-contrast": "./controls/forge-metal-contrast.js"
+    "./forge-metal-contrast": "./controls/forge-metal-contrast.js",
+    "./forge-focus-gauge": "./controls/forge-focus-gauge.js",
+    "./forge-quantity": "./controls/forge-quantity.js",
+    "./forge-rivet-spacing": "./controls/forge-rivet-spacing.js",
+    "./forge-stamp-alignment": "./controls/forge-stamp-alignment.js"
   },
   "files": [
     "controls",
