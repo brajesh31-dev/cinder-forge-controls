@@ -16,3 +16,5 @@ Hammer clearance raises the head on an actual guide, thickness changes the cross
 The focus gauge sharpens only the selected metal tool detail. A blank tray fills exactly the entered count; rivet spacing changes real layout, and stamp alignment moves actual slotted text.
 
 The tab plate slides to its actual active panel; chain links retract toward an ancestor; folding handle opens real selectable content; search shows only actual matching tools.
+
+An ingot marks the actual page, the return hammer moves with the real scroll offset, and alloy filter shows matched records. Quench timer changes steam opacity and metal color according to measured local elapsed time; no sensor data is fabricated.
