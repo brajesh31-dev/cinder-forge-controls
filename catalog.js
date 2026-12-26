@@ -49,5 +49,8 @@ export const ITEMS=[
 {"slug": "forge-rack-reorder", "tag": "forge-rack-reorder", "title": "Rack Reorder", "description": "Move actual tool records with buttons or drag; exact submitted order."},
 {"slug": "forge-tool-swap", "tag": "forge-tool-swap", "title": "Tool Swap", "description": "Swap two real tool assignments with reversible slot motion."},
 {"slug": "forge-coal-allocation", "tag": "forge-coal-allocation", "title": "Coal Allocation", "description": "Move actual coal units between two bins with conserved total of twelve."},
-{"slug": "forge-capacity", "tag": "forge-capacity", "title": "Forge Capacity", "description": "Native individual slot choices enforce maximum five occupied out of eight."}
+{"slug": "forge-capacity", "tag": "forge-capacity", "title": "Forge Capacity", "description": "Native individual slot choices enforce maximum five occupied out of eight."},
+{"slug": "forge-draft-stamp", "tag": "forge-draft-stamp", "title": "Draft Stamp", "description": "Draft inscription stays separate from committed label until explicitly applied."},
+{"slug": "forge-review-ingot", "tag": "forge-review-ingot", "title": "Review Ingot", "description": "Review an actual material and quantity snapshot; any edit invalidates it."},
+{"slug": "forge-final-strike", "tag": "forge-final-strike", "title": "Final Strike", "description": "A real local review then confirmation lowers the hammer; edit or undo revokes the actual snapshot."}
 ];
