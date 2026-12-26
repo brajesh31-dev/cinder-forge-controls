@@ -20,3 +20,5 @@ The tab plate slides to its actual active panel; chain links retract toward an a
 An ingot marks the actual page, the return hammer moves with the real scroll offset, and alloy filter shows matched records. Quench timer changes steam opacity and metal color according to measured local elapsed time; no sensor data is fabricated.
 
 The stopwatch needle turns from real elapsed time. Work Date inscribes the real native date. The metal comparison blade clips the finishing layer to the selected split, and stamp text reflects actual input without HTML interpretation.
+
+Metal tags show real normalized names. Tongs grip the actual selected file token and release on clear without uploading. The JSON inspection seal marks valid local records; the export sheet lifts only when a real download is requested.
