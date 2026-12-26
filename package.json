@@ -12,7 +12,10 @@
   "exports": {
     "./forge-anvil-switch": "./controls/forge-anvil-switch.js",
     "./forge-bellows-range": "./controls/forge-bellows-range.js",
-    "./forge-tongs-check": "./controls/forge-tongs-check.js"
+    "./forge-tongs-check": "./controls/forge-tongs-check.js",
+    "./forge-hammer-hold": "./controls/forge-hammer-hold.js",
+    "./forge-quench-toggle": "./controls/forge-quench-toggle.js",
+    "./forge-punch-rating": "./controls/forge-punch-rating.js"
   },
   "files": [
     "controls",
