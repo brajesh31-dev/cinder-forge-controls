@@ -19,7 +19,11 @@
     "./forge-cog-stepper": "./controls/forge-cog-stepper.js",
     "./forge-radio": "./controls/forge-radio.js",
     "./forge-split-jaw-range": "./controls/forge-split-jaw-range.js",
-    "./forge-iron-disclosure": "./controls/forge-iron-disclosure.js"
+    "./forge-iron-disclosure": "./controls/forge-iron-disclosure.js",
+    "./forge-rivet-bookmark": "./controls/forge-rivet-bookmark.js",
+    "./forge-strike-confirm": "./controls/forge-strike-confirm.js",
+    "./forge-ember-cancel": "./controls/forge-ember-cancel.js",
+    "./forge-hammer-undo": "./controls/forge-hammer-undo.js"
   },
   "files": [
     "controls",
