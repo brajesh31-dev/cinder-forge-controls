@@ -1,0 +1,1 @@
+Cinder Forge Controls: 53 planned independent original forge mechanisms, single-file JS controls. See catalog.js for names, docs/API.md and docs/CHOREOGRAPHY.md for behavior and motion, docs/INSTALL.md for installation. No network assets and zero runtime dependencies.
