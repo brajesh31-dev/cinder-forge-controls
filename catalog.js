@@ -33,5 +33,9 @@ export const ITEMS=[
 {"slug": "forge-tabs", "tag": "forge-tabs", "title": "Forge Tabs", "description": "Real accessible tabs expose slotted content with a sliding iron selector plate."},
 {"slug": "forge-chain-breadcrumb", "tag": "forge-chain-breadcrumb", "title": "Chain Breadcrumb", "description": "Navigate actual local tool ancestry; chain links attach and retract with depth."},
 {"slug": "forge-folding-tool-menu", "tag": "forge-folding-tool-menu", "title": "Folding Tool Menu", "description": "Native disclosure selects a real local action and closes with Escape."},
-{"slug": "forge-tool-search", "tag": "forge-tool-search", "title": "Tool Search", "description": "Filters an actual local tool record list and displays the exact match count."}
+{"slug": "forge-tool-search", "tag": "forge-tool-search", "title": "Tool Search", "description": "Filters an actual local tool record list and displays the exact match count."},
+{"slug": "forge-ingot-page", "tag": "forge-ingot-page", "title": "Ingot Page", "description": "Real local record pagination changes the visible ingots."},
+{"slug": "forge-anvil-return", "tag": "forge-anvil-return", "title": "Anvil Return", "description": "Return to top of an actual local scroll region; exact scroll offset submitted."},
+{"slug": "forge-steel-filter", "tag": "forge-steel-filter", "title": "Steel Filter", "description": "Native category choice filters actual supplied metal inventory."},
+{"slug": "forge-quench-timer", "tag": "forge-quench-timer", "title": "Quench Timer", "description": "A real monotonic countdown cools the illustrated blank, supports pause and restart."}
 ];
