@@ -13,3 +13,6 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Anvil Switch | `npm install @brajesh31-dev/forge-anvil-switch` | `<forge-anvil-switch>` |
 | Bellows Range | `npm install @brajesh31-dev/forge-bellows-range` | `<forge-bellows-range>` |
 | Tongs Check | `npm install @brajesh31-dev/forge-tongs-check` | `<forge-tongs-check>` |
+| Hammer Hold | `npm install @brajesh31-dev/forge-hammer-hold` | `<forge-hammer-hold>` |
+| Quench Toggle | `npm install @brajesh31-dev/forge-quench-toggle` | `<forge-quench-toggle>` |
+| Punch Rating | `npm install @brajesh31-dev/forge-punch-rating` | `<forge-punch-rating>` |
