@@ -22,3 +22,5 @@ An ingot marks the actual page, the return hammer moves with the real scroll off
 The stopwatch needle turns from real elapsed time. Work Date inscribes the real native date. The metal comparison blade clips the finishing layer to the selected split, and stamp text reflects actual input without HTML interpretation.
 
 Metal tags show real normalized names. Tongs grip the actual selected file token and release on clear without uploading. The JSON inspection seal marks valid local records; the export sheet lifts only when a real download is requested.
+
+Rack tools move in the actual order, two original tools swap slots, coal pieces distribute a fixed total, and storage slots only fill with valid capacity. All reversals change real submitted form state.
