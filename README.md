@@ -63,8 +63,36 @@
 | 52 | [Review Ingot](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-review-ingot) | Review an actual material and quantity snapshot; any edit invalidates it. |
 | 53 | [Final Strike](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-final-strike) | A real local review then confirmation lowers the hammer; edit or undo revokes the actual snapshot. |
 
-## Use
-Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
+## Quick start
+
+Download the [standalone module](controls/forge-anvil-switch.js) or use the download control in its live demo.
+
+```html
+<script type="module" src="./forge-anvil-switch.js"></script>
+<form><forge-anvil-switch name="enabled"></forge-anvil-switch></form>
+```
+
+The hammer moves because the switch actually changes state. FormData exposes the value as a string, and resetting the form restores the default. No external images, fonts, JavaScript libraries or sound files are required.
+
+### Install from GitHub Packages
+
+After the corresponding version is available, configure the scoped registry and install a single component or the full library:
+
+```sh
+npm config set @brajesh31-dev:registry https://npm.pkg.github.com
+npm install @brajesh31-dev/forge-anvil-switch
+# or
+npm install @brajesh31-dev/cinder-forge-controls
+```
+
+Import the single package or the matching umbrella subpath:
+```js
+import "@brajesh31-dev/forge-anvil-switch";
+// alternatively:
+import "@brajesh31-dev/cinder-forge-controls/forge-anvil-switch";
+```
+
+See [all 53 commands](docs/COMMANDS.md), [installation](docs/INSTALL.md), [the form API](docs/API.md), [choreography](docs/CHOREOGRAPHY.md), [accessibility](docs/ACCESSIBILITY.md), [architecture](docs/ARCHITECTURE.md), and [release verification](docs/RELEASE.md).
 
 ## Development
 Static source and all six viewport/motion browser configurations; release only after actual package installation and GitHub registry verification.
