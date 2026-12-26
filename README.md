@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/cinder-forge-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-6 of 53 planned controls. This number describes the source catalog, not release status.
+10 of 53 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -15,6 +15,10 @@
 | 4 | [Hammer Hold](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-hammer-hold) | Hold the hammer continuously for 800ms; release to commit an actual counted strike. |
 | 5 | [Quench Toggle](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-quench-toggle) | A native switch lowers and retrieves the metal blank from the quench tank. |
 | 6 | [Punch Rating](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-punch-rating) | Native rating selects the exact count of punch marks on the iron strip. |
+| 7 | [Cog Stepper](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-cog-stepper) | Bounded integer stepper turns a genuine indexed gear position. |
+| 8 | [Forge Radio](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-radio) | Select a real die shape and engage its metal press. |
+| 9 | [Split Jaw Range](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-split-jaw-range) | Two native ranges control constrained jaws and never cross. |
+| 10 | [Iron Disclosure](https://brajesh31-dev.github.io/cinder-forge-controls/demo.html?control=forge-iron-disclosure) | A hinged metal lid opens actual native disclosure content and closes with Escape. |
 
 ## Use
 Load one downloaded JS file with type=module; use its custom element in a form. No runtime dependencies or external assets.
