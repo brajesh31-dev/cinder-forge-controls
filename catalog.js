@@ -41,5 +41,9 @@ export const ITEMS=[
 {"slug": "forge-strike-stopwatch", "tag": "forge-strike-stopwatch", "title": "Strike Stopwatch", "description": "Tracks actual monotonic elapsed milliseconds and supports pause and reset."},
 {"slug": "forge-work-date", "tag": "forge-work-date", "title": "Work Date", "description": "Native calendar date sets the actual inscribed label and weekday."},
 {"slug": "forge-metal-compare", "tag": "forge-metal-compare", "title": "Metal Compare", "description": "Actual native range clips two original rough and finished metal illustrations."},
-{"slug": "forge-stamp-text", "tag": "forge-stamp-text", "title": "Stamp Text", "description": "Edits actual plain-text inscription, not pre-rendered copy."}
+{"slug": "forge-stamp-text", "tag": "forge-stamp-text", "title": "Stamp Text", "description": "Edits actual plain-text inscription, not pre-rendered copy."},
+{"slug": "forge-tool-tags", "tag": "forge-tool-tags", "title": "Tool Tags", "description": "Add and remove normalized unique local tool tags in a metal rack."},
+{"slug": "forge-local-file-tongs", "tag": "forge-local-file-tongs", "title": "Local File Tongs", "description": "Select and clear a genuine local File; native form value, no upload."},
+{"slug": "forge-metal-json-check", "tag": "forge-metal-json-check", "title": "Metal JSON Check", "description": "Validates actual structured local metal records with positive integer quantities."},
+{"slug": "forge-csv-export", "tag": "forge-csv-export", "title": "Forge CSV Export", "description": "Downloads exact local records as formula-safe CSV or JSON."}
 ];
