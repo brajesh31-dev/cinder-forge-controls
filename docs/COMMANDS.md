@@ -56,3 +56,7 @@ Umbrella: `npm install @brajesh31-dev/cinder-forge-controls`.
 | Local File Tongs | `npm install @brajesh31-dev/forge-local-file-tongs` | `<forge-local-file-tongs>` |
 | Metal JSON Check | `npm install @brajesh31-dev/forge-metal-json-check` | `<forge-metal-json-check>` |
 | Forge CSV Export | `npm install @brajesh31-dev/forge-csv-export` | `<forge-csv-export>` |
+| Rack Reorder | `npm install @brajesh31-dev/forge-rack-reorder` | `<forge-rack-reorder>` |
+| Tool Swap | `npm install @brajesh31-dev/forge-tool-swap` | `<forge-tool-swap>` |
+| Coal Allocation | `npm install @brajesh31-dev/forge-coal-allocation` | `<forge-coal-allocation>` |
+| Forge Capacity | `npm install @brajesh31-dev/forge-capacity` | `<forge-capacity>` |
