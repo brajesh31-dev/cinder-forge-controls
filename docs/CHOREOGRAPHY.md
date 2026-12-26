@@ -6,3 +6,5 @@ Hammer Hold moves the real hammer toward the ingot as the uninterrupted hold adv
 The cog rotates one indexed tooth per real step. Native die selection engages only the chosen press. The jaw edges move with their exact constrained range. Iron Disclosure hinges its lid around the native open state and reveals actual caller content. Visual audit corrected hammer lifting direction and aligned the bellows hit area with the moving handle.
 
 Rivet docks in a plate on bookmark, the metal seal lowers on confirmation, and both release on reversal. Ember cooling is bound to cancellation and restore, not a sensor. Hammer Undo moves through the original geometrical workpiece shapes on actual history movement.
+
+Ingot heating coverage is clipped to supplied progress, coal pieces reflect an exact count, the die plate travels to the real selected texture, and the crucible level follows the native range. None represents a live sensor.
