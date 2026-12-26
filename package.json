@@ -1,0 +1,38 @@
+{
+  "name": "@brajesh31-dev/cinder-forge-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-file forge-inspired UI controls",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cinder-forge-controls.git"
+  },
+  "exports": {
+    "./forge-anvil-switch": "./controls/forge-anvil-switch.js",
+    "./forge-bellows-range": "./controls/forge-bellows-range.js",
+    "./forge-tongs-check": "./controls/forge-tongs-check.js"
+  },
+  "files": [
+    "controls",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "docs",
+    "catalog.js",
+    "index.html",
+    "demo.html",
+    "gallery.css",
+    "gallery.js",
+    "LLM.txt"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:local": "node scripts/pack-local.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
